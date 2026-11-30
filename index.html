@@ -47,16 +47,21 @@ header a.contact{font-weight:600;text-decoration:none;font-size:15px;white-space
 .privacy .icon{background:#fff;width:56px;height:56px;flex:none}
 .privacy h2{font-size:24px;margin-bottom:8px;text-align:left}
 .privacy p{margin:0;color:#3d4357}
-.services{padding-top:16px;padding-bottom:24px}
-.services h2{font-size:clamp(23px,3vw,30px);text-align:center;margin:0 auto 8px}
-.services .intro{text-align:center;color:var(--muted);margin:0 auto 26px;max-width:760px}
-.services .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:640px){.services .grid{grid-template-columns:1fr}}
-.services .card{display:flex;flex-direction:column;gap:12px}
-.services .card p{flex:1}
-.svc-btn{display:block;text-align:center;background:var(--navy);color:#fff;border-radius:999px;padding:12px 18px;font-family:"DM Sans",sans-serif;font-weight:700;font-size:16px;line-height:1.3;text-decoration:none}
+.svc-nav .svc-panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 18px 16px}
+.svc-nav .svc-intro{margin:0 0 10px;font-size:14px;line-height:1.4;color:var(--muted);text-align:center}
+.svc-nav ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 14px}
+.svc-nav li{display:flex;flex-direction:column;gap:6px;min-width:0}
+.svc-btn{display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center;background:var(--navy);color:#fff;border-radius:999px;padding:10px 14px;font-family:"DM Sans",sans-serif;font-weight:700;font-size:15px;line-height:1.25;text-decoration:none}
 .svc-btn:hover{background:#16245c;text-decoration:underline}
 .svc-btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.svc-note{margin:0;font-size:13.5px;line-height:1.4;color:var(--muted);text-align:center}
+@media (max-width:900px){.svc-nav ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){
+  .svc-nav .svc-panel{padding:12px 12px 14px}
+  .svc-nav ul{gap:10px}
+  .svc-btn{min-height:56px;padding:8px 10px;font-size:14.5px}
+  .svc-note{font-size:13px}
+}
 .quote{text-align:center;padding-top:36px;padding-bottom:56px}
 .quote p{font-family:"DM Sans",sans-serif;font-size:clamp(21px,3vw,27px);color:var(--navy);font-weight:700;max-width:760px;margin:12px auto 0}
 footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:15px;color:var(--muted)}
@@ -80,6 +85,30 @@ footer a:hover,header a.contact:hover{text-decoration:underline}
     <a class="contact" href="mailto:info@daycasion.com">info@daycasion.com</a>
   </div>
 </header>
+
+<nav class="wrap svc-nav" aria-label="DayCasion services">
+  <div class="svc-panel">
+    <p class="svc-intro">DayCasion services open in your web browser and work best on a computer.</p>
+    <ul>
+      <li>
+        <a class="svc-btn" href="https://import.daycasion.com" aria-describedby="svc-note-import">Desktop Import</a>
+        <p class="svc-note" id="svc-note-import">Bring photos and videos from your computer into your Life Timeline.</p>
+      </li>
+      <li>
+        <a class="svc-btn" href="https://books.daycasion.com" aria-describedby="svc-note-books">DayCasion Keepsakes</a>
+        <p class="svc-note" id="svc-note-books">Books made from your DayCasion memories, on screen or in print.</p>
+      </li>
+      <li>
+        <a class="svc-btn" href="https://books.daycasion.com/studio" aria-describedby="svc-note-studio">ScrapCasion Studio</a>
+        <p class="svc-note" id="svc-note-studio">Design a scrapbook and order a printed hardcover. Have a gift code? Open ScrapCasion Studio and choose Redeem a gift.</p>
+      </li>
+      <li>
+        <a class="svc-btn" href="https://legacy.daycasion.com" aria-describedby="svc-note-legacy">Legacy Executor access</a>
+        <p class="svc-note" id="svc-note-legacy">Executors: use the secure link in your DayCasion email. Lost it? This page can email you a new link.</p>
+      </li>
+    </ul>
+  </div>
+</nav>
 
 <main>
   <section class="wrap hero">
@@ -129,33 +158,6 @@ footer a:hover,header a.contact:hover{text-decoration:underline}
         <h2>Your Memories. Your Privacy. Your Choice.</h2>
         <p>Your memories stay private unless you choose to share them. You control what others can see and what you leave behind.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="wrap services" id="services" aria-labelledby="services-title">
-    <h2 id="services-title">DayCasion Services</h2>
-    <p class="intro">Open these DayCasion services in your web browser. They work best on a computer.</p>
-    <div class="grid">
-      <article class="card">
-        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3H3a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm0 13H3V5h18v11z"/></svg></div>
-        <p>Bring photos and videos from your computer into your DayCasion Life Timeline.</p>
-        <a class="svc-btn" href="https://import.daycasion.com">Desktop Import</a>
-      </article>
-      <article class="card">
-        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 5c-1.1-.35-2.3-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg></div>
-        <p>Books made from the memories and stories you've kept in DayCasion, to read on screen or hold in your hands.</p>
-        <a class="svc-btn" href="https://books.daycasion.com">DayCasion Keepsakes</a>
-      </article>
-      <article class="card">
-        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm0 16H5V5h14v14zM7 7h10v2H7zm0 4h10v2H7zm0 4h6v2H7z"/></svg></div>
-        <p>Design a personal scrapbook on your computer and order it as a printed hardcover.</p>
-        <a class="svc-btn" href="https://books.daycasion.com/studio">ScrapCasion Studio</a>
-      </article>
-      <article class="card">
-        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 8h-1V6A5 5 0 0 0 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm3.1-9H8.9V6a3.1 3.1 0 0 1 6.2 0v2z"/></svg></div>
-        <p>Executors: use the secure link in your DayCasion email. Lost it? This page can email you a new link.</p>
-        <a class="svc-btn" href="https://legacy.daycasion.com">Legacy Executor access</a>
-      </article>
     </div>
   </section>
 
