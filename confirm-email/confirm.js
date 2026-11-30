@@ -7,7 +7,7 @@
 //   new email address from it, ends that sign-in at once and forgets it.
 (function () {
   'use strict';
-  var API = 'https://zwitjkrmzkvrektahuml.supabase.co/auth/v1';
+  var API = 'https://api.daycasion.com/auth/v1';
   var KEY = 'sb_publishable_rLS6pKOjZ80TtVGpkrYOsA_SyEq13Yy'; // public key (also in the app)
 
   // Never run inside someone else's frame.
