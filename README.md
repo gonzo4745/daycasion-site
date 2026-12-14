@@ -4,7 +4,10 @@ The public DayCasion website (one static page), hosted on GitHub Pages like `imp
 
 - Copy: the app's approved Welcome page wording; images: the app's logo and family photo.
 - Footer links: Support, Privacy, Terms, Subscriptions, Account Deletion (legal.daycasion.com), Desktop Import, Legacy.
-- "Coming soon to iPhone and Android": replace with App Store / Google Play badges once the apps are public.
+- App availability: "Now available" with the official App Store and Google Play badges (`img/badges/`, unmodified
+  artwork from Apple's marketing tools and Google Play's badge page), linking to `apps.apple.com/app/id6762521479` and
+  `play.google.com/store/apps/details?id=com.daniel.daycasion`. "Coming soon" stays on upcoming products only (eBooks,
+  printed keepsakes, DayCasion Keepsakes).
 
 ## Go-live (needs DNS approval)
 
